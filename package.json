@@ -1,0 +1,30 @@
+{
+  "name": "json-prettify-cli",
+  "version": "1.0.0",
+  "description": "A lightweight command-line tool for formatting and validating JSON data with syntax highlighting",
+  "main": "index.js",
+  "bin": {
+    "json-prettify": "./index.js"
+  },
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "json",
+    "prettify",
+    "formatter",
+    "cli",
+    "syntax-highlighting",
+    "validator",
+    "pretty-print"
+  ],
+  "author": "technicalanalysis00005-cell",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/technicalanalysis00005-cell/json-prettify-cli.git"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
